@@ -1,0 +1,3 @@
+cohort,n,total_meeting_dual_potency,primary_hits,secondary_hits,dual_IC50_max_uM,primary_JSF_min,secondary_JSF_min,secondary_JSF_upper_exclusive
+All shared experimental compounds,208,192,0,2,1,10,2,10
+Common independent holdout,11,10,0,0,1,10,2,10
